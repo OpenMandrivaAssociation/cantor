@@ -12,6 +12,7 @@ License:	GPLv2+
 Group:		Graphical desktop/KDE
 Url:		https://edu.kde.org/cantor/
 Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/%{name}-%{version}.tar.xz
+BuildRequires:	cmake(ECM)
 BuildRequires:	cmake ninja
 BuildRequires:	pkgconfig(libR)
 BuildRequires:	pkgconfig(lua)
@@ -35,6 +36,7 @@ BuildRequires:	cmake(KF6DocTools)
 BuildRequires:	cmake(KF6SyntaxHighlighting)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6IconThemes)
+BuildRequires:	cmake(KF6I18n)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Core5Compat)
 BuildRequires:	cmake(Qt6QmlCore)
